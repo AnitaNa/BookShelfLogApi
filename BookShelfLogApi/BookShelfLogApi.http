@@ -1,0 +1,6 @@
+@BookShelfLogApi_HostAddress = http://localhost:5053
+
+GET {{BookShelfLogApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
